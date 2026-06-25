@@ -63,5 +63,5 @@ Standard metrics like overall accuracy are deceptive on highly imbalanced target
 
 1. Clone this repository:
    ```bash
-   git clone [https://github.com/your-username/credit-card-fraud-detection.git](https://github.com/your-username/credit-card-fraud-detection.git)
-   cd credit-card-fraud-detection
+   git clone [https://github.com/iamrajgowtham/credit-card-fraud-detection-using-ml.git]
+   cd credit-card-fraud-detection-using-ml
